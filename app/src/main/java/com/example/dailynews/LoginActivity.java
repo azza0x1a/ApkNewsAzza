@@ -13,8 +13,10 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import com.bumptech.glide.Glide;
 import com.example.dailynews.Prevalent.Prevalent;
 import com.example.dailynews.models.Users;
+import com.example.newsapp.R;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.android.material.textfield.TextInputLayout;
@@ -38,6 +40,7 @@ public class LoginActivity extends AppCompatActivity {
 
     private String parentDbName = "Users";
     private CheckBox chkBoxRememberMe;
+    private Object Paper;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -62,7 +65,8 @@ public class LoginActivity extends AppCompatActivity {
         loadingBar = new ProgressDialog(this);
 
         chkBoxRememberMe = (CheckBox) findViewById(R.id.remember_me_chkb);
-        Paper.init(this);
+        Glide Paper = null;
+        Paper.init(Glide.get(this));
 
         LoginButton.setOnClickListener(new View.OnClickListener() {
             @Override

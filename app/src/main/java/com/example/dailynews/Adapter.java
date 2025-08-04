@@ -23,6 +23,7 @@ import com.bumptech.glide.request.RequestListener;
 import com.bumptech.glide.request.RequestOptions;
 import com.bumptech.glide.request.target.Target;
 import com.example.dailynews.models.Article;
+import com.example.newsapp.R;
 
 import java.util.List;
 

@@ -7,6 +7,8 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 
+import com.example.newsapp.R;
+
 public class LogRegActivity extends AppCompatActivity {
 
     private Button joinBtn, logRegBtn;

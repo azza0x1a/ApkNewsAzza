@@ -24,6 +24,7 @@ import com.example.dailynews.api.ApiClient;
 import com.example.dailynews.api.ApiInterface;
 import com.example.dailynews.models.Article;
 import com.example.dailynews.models.News;
+import com.example.newsapp.R;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -34,7 +35,7 @@ import retrofit2.Response;
 
 public class MainActivity extends AppCompatActivity implements SwipeRefreshLayout.OnRefreshListener{
 
-    public static final String API_KEY = "put_your_own_api_key";
+    public static final String API_KEY = "44463fdada194e24b941443c8ee6cd08";
     private RecyclerView recyclerView;
     private RecyclerView.LayoutManager layoutManager;
     private List<Article> articles = new ArrayList<>();
@@ -192,4 +193,3 @@ public class MainActivity extends AppCompatActivity implements SwipeRefreshLayou
         );
     }
 }
-ś
